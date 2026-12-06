@@ -3,14 +3,14 @@
 #include common.glsl
 #include underwater.glsl
 
-in vec3 pos;
-in vec3 normal;
-in vec4 color;
-in vec2 uv;
+attribute vec3 pos;
+attribute vec3 normal;
+attribute vec4 color;
+attribute vec2 uv;
 
 out VertexData {
 	vec3 normal;
-	vec3 color;
+	vec4 color;
 	vec2 uv[5];
 	vec4 texBlendFactor;
 } vertexOut;
@@ -25,6 +25,6 @@ void main() {
 		: 1.0;
 
     vertexOut.normal = (matW * vec4(normal, 0)).xyz;
-    vertexOut.color = color.xyz;
+    vertexOut.color = color;
     vertexOut.uv[0] = uv;
 }

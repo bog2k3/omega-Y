@@ -4,7 +4,7 @@
 #include <boglfw/utils/log.h>
 #include <boglfw/renderOpenGL/glToolkit.h>
 
-#include <GL/glew.h>
+#include <glad/gl.h>
 
 struct ImgDebugDraw::RenderData {
 	int shaderProgram;

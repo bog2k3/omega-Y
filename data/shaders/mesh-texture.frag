@@ -1,6 +1,6 @@
-in vec4 fColor;
-in vec2 fUV1;
-in vec3 fNormal;
+varying vec4 fColor;
+varying vec2 fUV1;
+varying vec3 fNormal;
 
 uniform sampler2D tex1;
 

@@ -1,6 +1,6 @@
 #version 330 core
 
-in vec2 fragUV;
+varying vec2 fragUV;
 
 uniform sampler2D frameBufferTexture;
 uniform vec2 sampleOffsets[4];

@@ -1,7 +1,7 @@
 #version 330 core
  
-in vec2 pos;
-in vec2 uv;
+attribute vec2 pos;
+attribute vec2 uv;
 
 out vec2 fragUV;
  

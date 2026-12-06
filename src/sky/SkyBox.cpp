@@ -14,7 +14,7 @@
 #include <glm/vec2.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-#include <GL/glew.h>
+#include <glad/gl.h>
 
 //#define DISABLE_SKYBOX
 

@@ -18,7 +18,7 @@
 #include <glm/vec3.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-#include <GL/glew.h>
+#include <glad/gl.h>
 
 struct Water::RenderData {
 	unsigned VAO_;

@@ -4,7 +4,7 @@
 
 #include <boglfw/utils/log.h>
 
-#include <GL/glew.h>
+#include <glad/gl.h>
 
 ShaderSkybox::ShaderSkybox() {
 	useUniformPack(SharedUniformPacks::upCommon);

@@ -5,7 +5,7 @@
 #include <boglfw/utils/assert.h>
 #include <boglfw/utils/log.h>
 
-#include <GL/glew.h>
+#include <glad/gl.h>
 
 ShaderTerrain::ShaderTerrain() {
 	useUniformPack(SharedUniformPacks::upCommon);

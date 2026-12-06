@@ -11,8 +11,7 @@
 #include <glm/mat4x4.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-#include <GL/glew.h>
-#include <GL/gl.h>
+#include <glad/gl.h>
 
 struct CustomMeshRenderer::RenderData {
 	unsigned shaderProgram_;

@@ -14,8 +14,7 @@
 #include <bullet/BulletDynamics/Dynamics/btDiscreteDynamicsWorld.h>
 
 #include <GLFW/glfw3.h>
-#include <GL/glew.h>
-#include <GL/gl.h>
+#include <glad/gl.h>
 
 void renderPostProcess(RenderData &renderData);
 
@@ -297,8 +296,8 @@ void renderPostProcess(RenderData &renderData) {
 
 	checkGLError("renderPostProcess 0");
 	// do the post-processing render
-	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP);
-	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP);
+	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
 	glBindVertexArray(postProcessData.VAO);
 	checkGLError("renderPostProcess 1");
 	glUseProgram(postProcessData.shaderProgram);

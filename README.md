@@ -9,7 +9,7 @@ re-iteration of the classic Omega-X first person shooter
 2. install dependencies: 
 - GLM https://github.com/g-truc/glm/releases/download/0.9.8.5/glm-0.9.8.5.zip
 - GLFW3 https://www.glfw.org/ 
-- GLEW http://glew.sourceforge.net/ 
+- GLAD https://gen.glad.sh/ 
 - ASIO https://think-async.com/Asio/Download.html 
 - libpng-devel, libz-devel, mesa-devel 
   

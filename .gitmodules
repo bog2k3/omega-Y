@@ -1,0 +1,3 @@
+[submodule "boglfw"]
+	path = boglfw
+	url = git@github.com:bog2k3/boglfw.git

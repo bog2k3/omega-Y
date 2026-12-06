@@ -1,9 +1,9 @@
 #version 330 core
 
-in vec3 vPos;
-in vec3 vNormal;
-in vec4 vColor;
-in vec2 vUV1;
+attribute vec3 vPos;
+attribute vec3 vNormal;
+attribute vec4 vColor;
+attribute vec2 vUV1;
  
 out vec4 fColor;
 out vec2 fUV1;

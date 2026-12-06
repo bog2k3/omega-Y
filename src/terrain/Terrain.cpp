@@ -30,7 +30,7 @@
 #include <bullet/BulletDynamics/Dynamics/btRigidBody.h>
 #include <bullet/BulletCollision/CollisionShapes/btHeightfieldTerrainShape.h>
 
-#include <GL/glew.h>
+#include <glad/gl.h>
 
 #include <new>
 #include <algorithm>

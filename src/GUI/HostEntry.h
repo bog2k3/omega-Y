@@ -2,6 +2,7 @@
 
 #include <boglfw/GUI/GuiContainerElement.h>
 #include <boglfw/utils/Event.h>
+#include <string>
 
 class HostEntry : public GuiContainerElement {
 public:

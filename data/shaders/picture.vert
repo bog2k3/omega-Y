@@ -1,7 +1,7 @@
 #version 330 core
 
-in vec3 pos;
-in vec2 uv;
+attribute vec3 pos;
+attribute vec2 uv;
 
 out VertexData {
 	vec2 uv;
