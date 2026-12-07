@@ -1,5 +1,5 @@
 # omega-Y
-re-iteration of the classic Omega-X first person shooter
+A stub for a First Person Shooter written entirely from scratch using bare OpenGL and Bullet-3D for physics.
 
 (uses Bugs OpenGL Framework library from https://github.com/bog2k3/boglfw.git)
 
@@ -12,16 +12,13 @@ re-iteration of the classic Omega-X first person shooter
 - GLAD https://gen.glad.sh/ 
 - ASIO https://think-async.com/Asio/Download.html 
 - libpng-devel, libz-devel, mesa-devel 
+
+3. update the submodules:
+```
+$ git submodule update --init
+```
   
-3. clone boglfw repo and build it:
-```
-$ ./build.sh
-```
-4. clone this repo and in its root directory create a file with the path to boglfw output files:
-```
-$ echo '/abs/path/to/boglfw/build/dist' > .boglfw_path
-```
-5. build:
+4. build:
 ```
 $ sh build.sh
 ```
